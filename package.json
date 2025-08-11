@@ -1,0 +1,12 @@
+{
+  "name": "simulador_corrida_mario",
+  "version": "0.0.1",
+  "main": "app.js",
+  "scripts": {
+    "test": "Rodando o teste"
+  },
+  "keywords": [],
+  "author": "Enzo José Oliveira Pereira",
+  "license": "ISC",
+  "description": "Simulador de corrida do Mario"
+}
